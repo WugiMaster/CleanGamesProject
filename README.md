@@ -3,10 +3,10 @@
 # CleanGamesProject
 
 <p align="center">
-  <img src="https://shields.io" alt="Python 3.10+" />
-  <img src="https://shields.io" alt="SQLite" />
-  <img src="https://shields.io" alt="Tkinter" />
-  <img src="https://shields.io" alt="ttkbootstrap" />
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Tkinter-GUI-00A86B?style=for-the-badge" alt="Tkinter" />
+  <img src="https://img.shields.io/badge/ttkbootstrap-Modern-5E5CE6?style=for-the-badge" alt="ttkbootstrap" />
 </p>
 
 Vienkārša datorprogramma digitālā spēļu veikala datubāzes pārvaldībai (`spelu_veikals.db`). Tajā var ērti skatīt, pievienot, mainīt un dzēst datus par lietotājiem, spēlēm, pasūtījumiem un atsauksmēm.
@@ -19,7 +19,6 @@ Vienkārša datorprogramma digitālā spēļu veikala datubāzes pārvaldībai (
 * **Meklēšana:** var ātri atrast vajadzīgo ierakstu tabulā pēc izvēlētās kolonnas (`Meklēt`).
 * **Ērti kopsavilkumi:** apakšējās pogas parāda apvienotu informāciju no vairākām tabulām uzreiz (piemēram, spēles kopā ar izstrādātāju un žanru nosaukumiem, nevis tikai ID numuriem).
 * **Kļūdu pārbaude:** programma neļauj ievadīt nepareizus datus (piemēram, burtus cenas vietā) un brīdina, ja ierakstu nevar izdzēst, jo tas ir piesaistīts citai tabulai.
-* **Spēļu pirkšanas loģika:** failā `main.py` ir izveidota funkcija `buy_game()`, kas pārbauda lietotāja naudu, aprēķina atlaidi, noformē pasūtījumu un pievieno spēli bibliotēkai.
 
 ---
 
@@ -84,14 +83,6 @@ cd CleanGamesProject
 python app.py
 ```
 > Ja fails `spelu_veikals.db` vēl nav izveidots, programma pati to izveidos un pievienos sākuma datus.
-
----
-
-## Ko vēl var uzlabot
-
-* Pievienot pogu programmas logā (`app.py`), lai varētu nopirkt spēli, izmantojot jau gatavo `buy_game()` funkciju.
-* Salabot pogu *Bibliotēka*, lai tā rādītu datus tieši no `library` tabulas.
-* Pievienot ierobežojumu tabulai `reviews`, lai viens lietotājs nevarētu novērtēt vienu spēli vairākas reizes.
 
 ---
 
