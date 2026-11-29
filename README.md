@@ -6,12 +6,13 @@
 
 **Darbvirsmas lietotne digitālā spēļu veikala (`Spēļu veikals`) datubāzes pārvaldībai**
 
-<p>
-  <img src="https://shields.io" alt="Python 3.10+" />
-  <img src="https://shields.io" alt="SQLite" />
-  <img src="https://shields.io" alt="Tkinter" />
-  <img src="https://shields.io" alt="ttkbootstrap" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Tkinter-GUI-00A86B?style=for-the-badge" alt="Tkinter" />
+  <img src="https://img.shields.io/badge/ttkbootstrap-Modern-5E5CE6?style=for-the-badge" alt="ttkbootstrap" />
 </p>
+
 
 <img width="1150" alt="CleanGamesProject saskarne" src="https://github.com" />
 
